@@ -18,3 +18,7 @@ of ML models and the importance of developing robust defenses against these soph
 
 - Dataset: https://www.kaggle.com/datasets/jsrojas/ip-network-traffic-flows-labeled-with-87-apps
 - Adversarial Robustness Toolbox (ART): https://github.com/Trusted-AI/adversarial-robustness-toolbox
+
+## License
+
+This project is licensed under the [Creative Commons Attribution 4.0 International License](./LICENSE.md).
