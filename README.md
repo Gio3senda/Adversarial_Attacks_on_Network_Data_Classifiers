@@ -12,7 +12,7 @@ network traffic data. This task, crucial for network security and traffic manage
 of ML models and the importance of developing robust defenses against these sophisticated threats.
 
 - All the source code is contained in **main.ipynb**
-- In **Report.pdf** you can find a detailed explanation of the project
+- In **report.pdf** you can find a detailed explanation of the project
 
 ## References
 
